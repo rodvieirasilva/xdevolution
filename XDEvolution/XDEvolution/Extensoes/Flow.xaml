@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="XDEvolution.Extensoes.Flow"
+          xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="502" Height="398"
+    xmlns:flow="clr-namespace:FlowComponent;assembly=FlowComponent" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="397*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <flow:FlowControl x:Name="flow" Loaded="flow_Loaded" MouseDown="flow_MouseDown2" Margin="1,-3,0,0"></flow:FlowControl>
+        <Slider Height="20" Margin="33,0,33,11" Name="slider" VerticalAlignment="Bottom" ValueChanged="slider_ValueChanged" Focusable="False" />
+        <RichTextBox Margin="12,27,0,27" Name="richTextBox1" VerticalScrollBarVisibility="Auto" OpacityMask="Black" DataContext="{Binding}" Foreground="#FF1741CB" HorizontalAlignment="Left" Width="227">
+            <RichTextBox.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#69FFFFFF" Offset="0.006" />
+                    <GradientStop Color="#CDFFFFFF" Offset="1" />
+                </LinearGradientBrush>
+            </RichTextBox.Background>
+        </RichTextBox>
+    </Grid>
+</UserControl>

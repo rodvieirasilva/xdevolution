@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9884D2BD-2530-4706-80AA-2ED333B7D2B6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>XDEvolution</RootNamespace>
+    <AssemblyName>XDEvolution</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>1</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>XDEvolution.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>model_icon3-2 cópia.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=x86">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=x86">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=14.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WebCam_Capture">
+      <HintPath>..\..\..\Downloads\WebCan\WebCam_Capture.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+    <Reference Include="XDEvolution, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <ExecutableExtension>.exe</ExecutableExtension>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Administracao\frmBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administracao\frmBack.designer.cs">
+      <DependentUpon>frmBack.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Administracao\frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administracao\frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\clFuncoes.cs" />
+    <Compile Include="Classes\EncodingTools.cs" />
+    <Compile Include="Classes\Multilang\CMLangConvertCharset.cs" />
+    <Compile Include="Classes\Multilang\CMLangConvertCharsetClass.cs" />
+    <Compile Include="Classes\Multilang\CMLangString.cs" />
+    <Compile Include="Classes\Multilang\CMLangStringClass.cs" />
+    <Compile Include="Classes\Multilang\CMultiLanguage.cs" />
+    <Compile Include="Classes\Multilang\CMultiLanguageClass.cs" />
+    <Compile Include="Classes\Multilang\IEnumCodePage.cs" />
+    <Compile Include="Classes\Multilang\IEnumRfc1766.cs" />
+    <Compile Include="Classes\Multilang\IEnumScript.cs" />
+    <Compile Include="Classes\Multilang\IMLangCodePages.cs" />
+    <Compile Include="Classes\Multilang\IMLangConvertCharset.cs" />
+    <Compile Include="Classes\Multilang\IMLangFontLink.cs" />
+    <Compile Include="Classes\Multilang\IMLangFontLink2.cs" />
+    <Compile Include="Classes\Multilang\IMLangLineBreakConsole.cs" />
+    <Compile Include="Classes\Multilang\IMLangString.cs" />
+    <Compile Include="Classes\Multilang\IMLangStringAStr.cs" />
+    <Compile Include="Classes\Multilang\IMLangStringBufA.cs" />
+    <Compile Include="Classes\Multilang\IMLangStringBufW.cs" />
+    <Compile Include="Classes\Multilang\IMLangStringWStr.cs" />
+    <Compile Include="Classes\Multilang\IMultiLanguage.cs" />
+    <Compile Include="Classes\Multilang\IMultiLanguage2.cs" />
+    <Compile Include="Classes\Multilang\IMultiLanguage3.cs" />
+    <Compile Include="Classes\Multilang\ISequentialStream.cs" />
+    <Compile Include="Classes\Multilang\IStream.cs" />
+    <Compile Include="Classes\Multilang\tagDetectEncodingInfo.cs" />
+    <Compile Include="Classes\Multilang\tagMIMECONTF.cs" />
+    <Compile Include="Classes\Multilang\tagMIMECPINFO.cs" />
+    <Compile Include="Classes\Multilang\tagMIMECSETINFO.cs" />
+    <Compile Include="Classes\Multilang\tagMLCPF.cs" />
+    <Compile Include="Classes\Multilang\tagMLDETECTCP.cs" />
+    <Compile Include="Classes\Multilang\tagMLSTR_FLAGS.cs" />
+    <Compile Include="Classes\Multilang\tagRFC1766INFO.cs" />
+    <Compile Include="Classes\Multilang\tagSCRIPFONTINFO.cs" />
+    <Compile Include="Classes\Multilang\tagSCRIPTINFO.cs" />
+    <Compile Include="Classes\Multilang\tagSTATSTG.cs" />
+    <Compile Include="Classes\Multilang\tagUNICODERANGE.cs" />
+    <Compile Include="Classes\Multilang\_FILETIME.cs" />
+    <Compile Include="Classes\Multilang\_LARGE_INTEGER.cs" />
+    <Compile Include="Classes\Multilang\_RemotableHandle.cs" />
+    <Compile Include="Classes\Multilang\_ULARGE_INTEGER.cs" />
+    <Compile Include="Classes\Multilang\__MIDL_IWinTypes_0009.cs" />
+    <Compile Include="Classes\ThumbnailManager.cs" />
+    <Compile Include="Cliente\frmCadCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cliente\frmCadCliente.Designer.cs">
+      <DependentUpon>frmCadCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cliente\frmCadDependentes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cliente\frmCadDependentes.Designer.cs">
+      <DependentUpon>frmCadDependentes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dados\DataSet_Dados_Do_Banco_All.cs">
+      <DependentUpon>DataSet_Dados_Do_Banco_All.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dados\DataSet_Dados_Do_Banco_All.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet_Dados_Do_Banco_All.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DVD\Categoria\frmCadCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DVD\Categoria\frmCadCategoria.Designer.cs">
+      <DependentUpon>frmCadCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DVD\Filme\frmCadFilme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DVD\Filme\frmCadFilme.Designer.cs">
+      <DependentUpon>frmCadFilme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DVD\Categoria\frmCadGenero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DVD\Categoria\frmCadGenero.Designer.cs">
+      <DependentUpon>frmCadGenero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extensoes\Flow.xaml.cs">
+      <DependentUpon>Flow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Extensoes\frmSobre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Extensoes\frmSobre.Designer.cs">
+      <DependentUpon>frmSobre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extensoes\frmWebCan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Extensoes\Form1.Designer.cs">
+      <DependentUpon>frmWebCan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extensoes\frmDados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Extensoes\frmDados.Designer.cs">
+      <DependentUpon>frmDados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extensoes\frmNavegador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Extensoes\frmNavegador.Designer.cs">
+      <DependentUpon>frmNavegador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Helper.cs" />
+    <Compile Include="Classes\WebCam.cs" />
+    <Compile Include="Locacao\frmDev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Locacao\frmDev.Designer.cs">
+      <DependentUpon>frmDev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Locacao\frmLoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Locacao\frmLoc.Designer.cs">
+      <DependentUpon>frmLoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Locacao\frmReserva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Locacao\frmReserva.Designer.cs">
+      <DependentUpon>frmReserva.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Relatorios\crTopEstrelas.cs">
+      <DependentUpon>crTopEstrelas.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Relatorios\crLocacoes.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crLocacoes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Relatorios\crNotinha.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crNotinha.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Relatorios\crTopAlugados.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crTopAlugados.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Relatorios\crTopClientes.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crTopClientes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Relatorios\frmHistoricoLocacoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Relatorios\frmHistoricoLocacoes.Designer.cs">
+      <DependentUpon>frmHistoricoLocacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Relatorios\frmSelecionaData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Relatorios\frmSelecionaData.Designer.cs">
+      <DependentUpon>frmSelecionaData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Relatorios\frmTopFilmes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Relatorios\frmTopFilmes.Designer.cs">
+      <DependentUpon>frmTopFilmes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Relatorios\frmTopClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Relatorios\frmTopClientes.Designer.cs">
+      <DependentUpon>frmTopClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmMenuBar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmMenuBar.Designer.cs">
+      <DependentUpon>frmMenuBar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmSplash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmSplash.Designer.cs">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Administracao\frmBack.resx">
+      <DependentUpon>frmBack.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administracao\frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cliente\frmCadCliente.resx">
+      <DependentUpon>frmCadCliente.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cliente\frmCadDependentes.resx">
+      <DependentUpon>frmCadDependentes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DVD\Categoria\frmCadCategoria.resx">
+      <DependentUpon>frmCadCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DVD\Filme\frmCadFilme.resx">
+      <DependentUpon>frmCadFilme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DVD\Categoria\frmCadGenero.resx">
+      <DependentUpon>frmCadGenero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Extensoes\frmDados.resx">
+      <DependentUpon>frmDados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Extensoes\frmNavegador.resx">
+      <DependentUpon>frmNavegador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Extensoes\frmSobre.resx">
+      <DependentUpon>frmSobre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Extensoes\frmWebCan.resx">
+      <DependentUpon>frmWebCan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Locacao\frmDev.resx">
+      <DependentUpon>frmDev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Locacao\frmLoc.resx">
+      <DependentUpon>frmLoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Locacao\frmReserva.resx">
+      <DependentUpon>frmReserva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\crTopEstrelas.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crTopEstrelas.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\crLocacoes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crLocacoes.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\crNotinha.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crNotinha.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\crTopAlugados.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crTopAlugados.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\crTopClientes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crTopClientes.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\frmHistoricoLocacoes.resx">
+      <DependentUpon>frmHistoricoLocacoes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\frmSelecionaData.resx">
+      <DependentUpon>frmSelecionaData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\frmTopFilmes.resx">
+      <DependentUpon>frmTopFilmes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Relatorios\frmTopClientes.resx">
+      <DependentUpon>frmTopClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmMenu.resx">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Sistema\frmMenuBar.resx">
+      <DependentUpon>frmMenuBar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sistema\frmSplash.resx">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Dados\DataSet_Dados_Do_Banco_All.xsc">
+      <DependentUpon>DataSet_Dados_Do_Banco_All.xsd</DependentUpon>
+    </None>
+    <None Include="Dados\DataSet_Dados_Do_Banco_All.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet_Dados_Do_Banco_All.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Dados\DataSet_Dados_Do_Banco_All.xss">
+      <DependentUpon>DataSet_Dados_Do_Banco_All.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="Sistema\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sistema\frmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sistema\frmMenu.Designer.cs">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.10.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Dados\XD_DATA_USB.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Dados\XD_DATA_USB_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>XD_DATA_USB.mdf</DependentUpon>
+    </Content>
+    <Content Include="model_icon3-2 cópia.ico" />
+    <Content Include="Resources\Icones\frmCadCategoria.ico" />
+    <Content Include="Resources\Icones\frmCadCliente.ico" />
+    <Content Include="Resources\Icones\frmCadDependente.ico" />
+    <Content Include="Resources\Icones\frmCadFilme.ico" />
+    <Content Include="Resources\Icones\frmCadGenero.ico" />
+    <Content Include="Resources\Icones\frmDados.ico" />
+    <Content Include="Resources\Icones\frmDev.ico" />
+    <Content Include="Resources\Icones\frmLoc.ico" />
+    <Content Include="Resources\Icones\frmLogin.ico" />
+    <Content Include="Resources\Icones\frmMenu.ico" />
+    <Content Include="Resources\Icones\frmMenuBar.ico" />
+    <Content Include="Resources\Icones\frmNavegador.ico" />
+    <Content Include="Resources\Icones\frmRelatorio.ico" />
+    <Content Include="Resources\Icones\frmReserva.ico" />
+    <Content Include="Resources\Icones\frmUser.ico" />
+    <Content Include="Resources\Icones\frmWebCam.ico" />
+    <None Include="Resources\miniblack.jpg" />
+    <None Include="Resources\miniyellow.jpg" />
+    <None Include="Resources\minired.jpg" />
+    <None Include="Resources\minigreen.jpg" />
+    <None Include="Resources\ok.png" />
+    <None Include="Resources\error.png" />
+    <None Include="Resources\semImagem.png" />
+    <None Include="Resources\semImagem.jpg" />
+    <None Include="Resources\btnClientesMini.png" />
+    <None Include="Resources\btnLocMini.png" />
+    <None Include="Resources\btnLoc.png" />
+    <None Include="Resources\btnFilmesMini.png" />
+    <None Include="Resources\btnFilmes.png" />
+    <None Include="Resources\btnClientes.png" />
+    <None Include="Resources\rodape.png" />
+    <None Include="Resources\menubar.png" />
+    <None Include="Resources\boxside.png" />
+    <None Include="Resources\btnRedTail.png" />
+    <None Include="Resources\btnRed.png" />
+    <None Include="Resources\btnGreenTail.png" />
+    <None Include="Resources\btnGreen.png" />
+    <None Include="Resources\btnBlueTail.png" />
+    <None Include="Resources\btnBlue.png" />
+    <None Include="Resources\ns2.jpg" />
+    <None Include="Resources\3s.jpg" />
+    <None Include="Resources\2s.jpg" />
+    <None Include="Resources\1s.jpg" />
+    <None Include="Resources\4s.jpg" />
+    <None Include="Resources\5s.jpg" />
+    <None Include="Resources\ns1.jpg" />
+    <None Include="Resources\4s1.jpg" />
+    <None Include="Resources\3s1.jpg" />
+    <None Include="Resources\2s1.jpg" />
+    <None Include="Resources\1s1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Classes\Themes\Generic.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Extensoes\Flow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FlowComponent\FlowComponent.csproj">
+      <Project>{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}</Project>
+      <Name>FlowComponent</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,51 @@
+cadastros (incluir, excluir, alterar)
+***genero OK
+***categoria OK
+***filme OK
+***clientes ok
+***dependentes ok
+***usuarios ok
+
+relações fk (deletar entidade referenciada em outra entidade)
+***dependente em depcli OK
+***cliente em depcli ok
+***cliente em reserva ok
+***dvd em itemlocacao ok
+***dvd em reserva ok
+***cliente em locacao ok
+***dependente em locacao ok
+***usuario em locacao ok
+***genero em DVD ok
+***categoria em dvd (impossivel deletar) OK
+
+
+teste de capacidade (cadastrar grande numero de registros)
+***10.000 filmes com imagens >>> nao passou do splash screen em +-10 Min
+***10.000 filmes com imagens e listmagens desabilitada >>> +-40 seg para carregar frmFilmes
+
+***5.000 filmes com 1.000 imagens >>> +-5 seg para pesquisa no Menu e +-7 seg para carregar frmMenu
+
+
+
+
+usuario nivel 0 acessa categoria livremente
+tela dependentes fica com botoes desabilitados para administrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

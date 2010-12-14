@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XDEvolution", "XDEvolution\XDEvolution.csproj", "{9884D2BD-2530-4706-80AA-2ED333B7D2B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowComponent", "FlowComponent\FlowComponent.csproj", "{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "XDe2.0", "XDe2.0\XDe2.0.vdproj", "{089D2872-4473-4219-A345-E7D25F5BC53C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InstaladorSQLSERVER", "InstaladorSQLSERVER\InstaladorSQLSERVER.csproj", "{26D21A1E-D4E0-457E-9084-1E399911CE04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{9884D2BD-2530-4706-80AA-2ED333B7D2B6}.Release|x86.ActiveCfg = Release|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{F26592D5-D0C2-4A3B-A520-CC1A2B817AEE}.Release|x86.ActiveCfg = Release|Any CPU
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Debug|Any CPU.ActiveCfg = Debug
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Debug|Mixed Platforms.ActiveCfg = Debug
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Debug|x86.ActiveCfg = Debug
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Release|Any CPU.ActiveCfg = Release
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Release|Mixed Platforms.ActiveCfg = Release
+		{089D2872-4473-4219-A345-E7D25F5BC53C}.Release|x86.ActiveCfg = Release
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Debug|x86.ActiveCfg = Debug|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Debug|x86.Build.0 = Debug|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Release|Any CPU.ActiveCfg = Release|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Release|Mixed Platforms.Build.0 = Release|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Release|x86.ActiveCfg = Release|x86
+		{26D21A1E-D4E0-457E-9084-1E399911CE04}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
