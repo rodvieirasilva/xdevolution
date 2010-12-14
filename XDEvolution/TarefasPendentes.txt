@@ -1,14 +1,15 @@
 
-frmMenu******************************************
-//*TOOLSTRIP CLIENTE.RG NAO FUNCIONA
-*//CLIENTE.APELIDO NAO APARECE NA TOOLSTRIP
-*FOTO cliente não atualiza no menu
-*foto filmes mão atualiza no menu
-*//	botoes menu bar sem codigo
-*//devolução não salva colunas vidiveis direito ou nao carrega (sei la)
 
-escluir cliente decli tabem
-tirar top most do seleciona data
+
+
+frmMenu******************************************
+
+Fazer controle de caixa...
+Revisada nas locações mostradas...
+Relatórios de caixa...
+E Se você est[a lendo isso Parabéns...
+
+
 *************************************************
 
 
