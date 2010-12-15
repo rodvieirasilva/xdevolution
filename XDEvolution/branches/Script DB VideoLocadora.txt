@@ -1,0 +1,182 @@
+
+
+create table Usuario
+(
+usr_Id int not null identity primary key,
+usr_Login varchar(16),
+usr_Senha varchar(8),
+usr_Nivel int,
+usr_Nome varchar(50),
+usr_Foto image
+)
+
+INSERT INTO Usuario
+(usr_Login, usr_Senha,usr_Nivel)
+VALUES
+('xd','xd',3) 
+
+
+create table Cliente
+(
+cli_Id int not null identity primary key,
+cli_DtCadastro datetime,
+cli_Nome varchar(80),
+cli_CPF varchar(15),
+cli_RG varchar(15),
+cli_Logradouro varchar(80),
+cli_Bairro varchar(30),
+cli_Cidade varchar(40),
+cli_Email varchar(80),
+cli_Fone varchar(15),
+cli_Fone2 varchar(15),
+cli_DtNascimento datetime,
+cli_QtAlugados int,
+cli_Foto image,
+cli_Apelido varchar(80)
+)
+
+insert into Cliente
+(cli_Nome,cli_Apelido)values('CLIENTE EXCLUIDO','CLIENTE EXCLUIDO')
+
+create table Dependente
+(
+dep_Id int not null identity primary key,
+dep_Nome varchar(80),
+dep_Rg varchar(15),
+dep_Cpf varchar(15),
+dep_DtNascimento datetime,
+dep_DtCadastro datetime,
+dep_Foto image
+)
+
+INSERT INTO Dependente
+(dep_Nome)
+VALUES
+('Master DVD') 
+
+create table DepCli
+(
+cli_Id int not null,
+dep_Id int not null,
+Foreign key (cli_Id) references Cliente,
+Foreign key (dep_Id) references Dependente
+)
+
+create table Genero
+(
+gen_Id int not null identity primary key,
+gen_DtCadastro datetime,
+gen_Descricao varchar(25)
+)
+
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('SEM GÊNERO',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('FICÇÃO',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('DRAMA',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('SUSPENSE',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('COMÉDIA',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('MUSICAL',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('ROMANCE',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('TERROR',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('AÇÃO',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('ADULTO',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('INFANTIL',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('AVENTURA',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('MUSICAL',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('SHOW',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('KARAOKÊ',GETDATE()) 
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('BÍBLICO',GETDATE()) 
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('DOCUMENTÁRIO',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('OUTROS',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('COMÉDIA ROMÂNTICA',GETDATE())
+INSERT INTO Genero (gen_Descricao,gen_DtCadastro)VALUES('GAMES',GETDATE())     
+
+create table Categoria
+(
+cat_Id int not null identity primary key,
+cat_DtCadastro datetime,
+cat_Descricao varchar(25),
+cat_PrazoDevolucao varchar(10),
+cat_Preco numeric(4,2)
+)
+
+INSERT INTO Categoria
+(cat_Descricao,cat_DtCadastro,cat_PrazoDevolucao,cat_Preco)
+VALUES('DVD Catálogo',GETDATE(),'48 horas',2.00)
+INSERT INTO Categoria
+(cat_Descricao,cat_DtCadastro,cat_PrazoDevolucao,cat_Preco)
+VALUES('DVD Lançamento',GETDATE(),'24 horas',3.00)
+
+create table DVD
+(
+dvd_Id int not null identity  primary key,
+dvd_DtCadastro datetime,
+dvd_Codigo int,
+dvd_NomePt varchar(50),
+dvd_Produtora varchar(25),
+dvd_Duracao int,
+dvd_Diretor varchar(25),
+dvd_Censura varchar(15),
+dvd_AnoLancamento int, 
+dvd_Status char(10),
+dvd_Estrelas decimal(5,4),
+dvd_NumeroLocacoes int,
+dvd_NomeOr nchar(50),
+dvd_Imagem image,
+gen_Id int,
+cat_Id int,
+dvd_Sinopse varchar(MAX)
+foreign key (gen_Id) references Genero,
+foreign key (cat_Id) references Categoria
+)
+
+
+
+create table Locacao
+(
+loc_Id int not null identity Primary Key,
+cli_Id int,
+loc_ValorTotal numeric(4,2),
+loc_Status char(10),
+loc_DtLocacao datetime,
+loc_Pago char(25),
+loc_Atrasos char(3),
+usr_Id int,
+dep_Id int
+Foreign key (cli_Id) references Cliente,
+Foreign key (usr_Id) references Usuario,
+Foreign key (dep_Id) references Dependente
+)
+
+create table ItemLocacao
+(
+ite_Id int not null identity primary key,
+loc_Id int,
+dvd_Id int,
+ite_Valor numeric(4,2),
+ite_Status char(10),
+ite_DtDevolucao datetime,
+Foreign Key (loc_Id) references Locacao,
+Foreign key (dvd_Id) references DVD
+)
+
+create table ListaEspera
+(
+lis_Id int not null identity primary key,
+cli_Id int,
+dvd_Id int,
+lis_DataReserva datetime,
+Foreign Key (cli_Id) references Cliente,
+Foreign key (dvd_Id) references DVD
+)
+
+
+
+
+
+
+
+
+
+
+
+

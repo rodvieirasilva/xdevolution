@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="VideoLocadora">
+</Property><Property Name="Solution File" Value="E:\Programa05\VideoLocadora\VideoLocadora.sln">
+</Property><Property Name="User Options File" Value="E:\Programa05\VideoLocadora\VideoLocadora.suo">
+</Property><Property Name="Date" Value="terça-feira, 13 de julho de 2010">
+</Property><Property Name="Time" Value="19:04">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="VideoLocadora.sln" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora.sln">
+</Event><Event ErrorLevel="0" Project="" Source="VideoLocadora.suo" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora.suo">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\VideoLocadora.csproj" Description="Project file successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\VideoLocadora.csproj">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\VideoLocadora.csproj.user" Description="Project user file successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\VideoLocadora.csproj.user">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Cliente\frmClienteCadastro.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Cliente\frmClienteCadastro.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Cliente\frmClienteCadastro.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Cliente\frmClienteCadastro.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\DVD\Filme\frmFilmeCadastro.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\DVD\Filme\frmFilmeCadastro.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\DVD\Filme\frmFilmeCadastro.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\DVD\Filme\frmFilmeCadastro.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Locacao\frmLocacao.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Locacao\frmLocacao.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Locacao\frmLocacao.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Locacao\frmLocacao.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Program.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Program.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Properties\AssemblyInfo.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Properties\Resources.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Properties\Resources.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Properties\Settings.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Properties\Settings.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Sistema\frmMenu.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Sistema\frmMenu.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Sistema\frmMenu.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Sistema\frmMenu.Designer.cs">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\app.config" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\app.config">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Properties\Settings.settings" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Properties\Settings.settings">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Resources\botaomenu.png" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Resources\botaomenu.png">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Resources\border.png" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Resources\border.png">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Resources\botao2.png" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Resources\botao2.png">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Resources\SOFTWAR.jpg" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Resources\SOFTWAR.jpg">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Cliente\frmClienteCadastro.resx" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Cliente\frmClienteCadastro.resx">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\DVD\Filme\frmFilmeCadastro.resx" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\DVD\Filme\frmFilmeCadastro.resx">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Locacao\frmLocacao.resx" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Locacao\frmLocacao.resx">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Properties\Resources.resx" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Properties\Resources.resx">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\Sistema\frmMenu.resx" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\VideoLocadora\Sistema\frmMenu.resx">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\VideoLocadora.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="VideoLocadora" Source="VideoLocadora\VideoLocadora.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\dll_VideoLocadora.csproj" Description="Project file successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\dll_VideoLocadora.csproj">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\dll_VideoLocadora.csproj.user" Description="Project user file successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\dll_VideoLocadora.csproj.user">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\Class1.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\Class1.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clBancodados.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clBancodados.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clCliente.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clCliente.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clFilme.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clFilme.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clFuncoesGerais.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clFuncoesGerais.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clCategoria.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clCategoria.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clItemLocacao.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clItemLocacao.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\clLocacao.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\clLocacao.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\Properties\AssemblyInfo.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\Properties\Settings.Designer.cs" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\Properties\Settings.Designer.cs">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\app.config" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\app.config">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\Properties\Settings.settings" Description="File successfully backed up as E:\Programa05\VideoLocadora\Backup\dll_VideoLocadora\Properties\Settings.settings">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\dll_VideoLocadora.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="dll_VideoLocadora" Source="dll_VideoLocadora\dll_VideoLocadora.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="VideoLocadora.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="VideoLocadora.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="VideoLocadora" Source="VideoLocadora\VideoLocadora.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="dll_VideoLocadora" Source="dll_VideoLocadora\dll_VideoLocadora.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
