@@ -13,6 +13,8 @@ Projeto **Grupo SoftWar**:
 
 Orientadores: Neucy D. Xavier Pinto e Neusa Camargo · Coordenação do curso: Renata Alves L. Brosco.
 
+Todos os integrantes concordaram com a publicação do projeto e do código.
+
 ## O Projeto
 
 XDEvolution é um sistema desktop em **C# (.NET Framework 3.5)** para administrar uma vídeo locadora: cadastro de filmes, clientes e usuários, locações, devoluções, prazos e relatórios, com persistência em **SQL Server** e instalador próprio do banco.
@@ -37,6 +39,16 @@ O projeto original foi feito para o Visual Studio da época (.NET Framework 3.5)
 1. Execute o script `XDEvolution/Script DB VideoLocadora.txt` em um SQL Server.
 2. Preencha as strings de conexão em `XDEvolution/app.config` (os valores do repositório são placeholders `CHANGE_ME`).
 3. Abra `XDEvolution/XDEvolution.sln` no Visual Studio e compile.
+
+## Mídia
+
+As capturas de tela e o GIF da splash em `media/` são gerados a partir do documento original do TCC:
+
+```bash
+./scripts/generate-media.sh   # ou: mise run media
+```
+
+Requer `libreoffice`, `imagemagick` e `python3`. O GIF é uma reconstrução da animação original (a janela desliza 12 px por tick), não uma gravação de tela.
 
 ## English Summary
 

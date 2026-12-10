@@ -5,6 +5,10 @@ gitleaks = "latest"
 description = "Scan the repository for leaked secrets"
 run = "gitleaks detect --source . --no-banner"
 
+[tasks.media]
+description = "Regenerate screenshots and the splash GIF from the TCC document"
+run = "./scripts/generate-media.sh"
+
 [tasks.verify]
 description = "Scan the full history for secrets"
 run = "gitleaks detect --source . --no-banner"
