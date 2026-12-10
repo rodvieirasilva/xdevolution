@@ -42,14 +42,17 @@ mkdir -p "$WORK/frames"
 if [[ -n "$BACKGROUND_IMAGE" && -f "$BACKGROUND_IMAGE" ]]; then
   echo "   desktop background: $BACKGROUND_IMAGE"
   magick "$BACKGROUND_IMAGE" -resize '1024x768^' -gravity center -extent 1024x768 "$WORK/desktop-base.png"
+  desktop=("$WORK/desktop-base.png")
 else
-  magick -size 1024x768 xc:white "$WORK/desktop-base.png"
+  desktop=(-size 1024x768 xc:white)
 fi
-magick "$WORK/desktop-base.png" "$OUT/taskbar.png" -gravity south -composite "$WORK/desktop.png"
 i=0
 hold_frames=20
 for x in $(seq 322 12 1524); do
-  magick "$WORK/desktop.png" "$OUT/splash-bg.png" -geometry "+${x}+246" -composite \
+  # One process per frame: a white base saved to disk comes back Gray and
+  # flattens the taskbar colors, so base + taskbar + splash are composed together.
+  magick "${desktop[@]}" "$OUT/taskbar.png" -gravity south -composite \
+    -gravity northwest "$OUT/splash-bg.png" -geometry "+${x}+246" -composite \
     -resize 640x480 "$WORK/frames/frame_$(printf '%04d' "$i").png"
   i=$((i + 1))
   if (( x == 322 )); then
