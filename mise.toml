@@ -9,6 +9,10 @@ run = "gitleaks detect --source . --no-banner"
 description = "Regenerate screenshots and the splash GIF from the TCC document"
 run = "./scripts/generate-media.sh"
 
+[tasks.docs]
+description = "Convert the TCC Word documents to Markdown"
+run = "./scripts/doc-to-md.sh"
+
 [tasks.verify]
 description = "Scan the full history for secrets"
 run = "gitleaks detect --source . --no-banner"

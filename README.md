@@ -50,6 +50,16 @@ As capturas de tela e o GIF da splash em `media/` são gerados a partir do docum
 
 Requer `libreoffice`, `imagemagick` e `python3`. O GIF é uma reconstrução da animação original (a janela desliza 12 px por tick), não uma gravação de tela.
 
+## Documentação
+
+Além dos `.doc` originais, a pasta `Documentação/` guarda as versões em Markdown (`PRINCIPAL.md`, `Manual_Usuário.md`), geradas por:
+
+```bash
+./scripts/doc-to-md.sh   # ou: mise run docs
+```
+
+As imagens embutidas nos documentos continuam nos `.md` como data URIs, então cada arquivo é autocontido.
+
 ## English Summary
 
 XDEvolution is a 2010 final-year project for the Computer Technician course at ETEC Fernando Prestes: a C#/.NET 3.5 desktop application to manage a video rental store (movies, customers, rentals, returns, reports) backed by SQL Server, built by the six-person SoftWar group. It was graded **10/10**. Connection strings are sanitized placeholders.
