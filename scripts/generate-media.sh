@@ -30,6 +30,9 @@ soffice --headless --convert-to html --outdir "$WORK/figs" "$DOC" >/dev/null
 echo "== extracting figures and the splash background"
 python3 "$ROOT/scripts/extract-media.py" "$WORK/figs/PRINCIPAL.html" "$RESX" "$OUT"
 
+# The Windows taskbar (with the clock) from the bottom of the "Cadastro de Categorias" print.
+magick "$OUT/categorias.png" -gravity south -crop 1024x40+0+0 +repage "$OUT/taskbar.png"
+
 echo "== rendering the splash GIF"
 # frmSplash.cs slides the 380x266 window 12 px per timer tick until it leaves
 # the screen (screen width + 500). The GIF holds the first frame for ~0.6 s
@@ -38,10 +41,11 @@ rm -rf "$WORK/frames"
 mkdir -p "$WORK/frames"
 if [[ -n "$BACKGROUND_IMAGE" && -f "$BACKGROUND_IMAGE" ]]; then
   echo "   desktop background: $BACKGROUND_IMAGE"
-  magick "$BACKGROUND_IMAGE" -resize '1024x768^' -gravity center -extent 1024x768 "$WORK/desktop.png"
+  magick "$BACKGROUND_IMAGE" -resize '1024x768^' -gravity center -extent 1024x768 "$WORK/desktop-base.png"
 else
-  magick -size 1024x768 xc:'#2b2b33' "$WORK/desktop.png"
+  magick -size 1024x768 xc:white "$WORK/desktop-base.png"
 fi
+magick "$WORK/desktop-base.png" "$OUT/taskbar.png" -gravity south -composite "$WORK/desktop.png"
 i=0
 hold_frames=20
 for x in $(seq 322 12 1524); do

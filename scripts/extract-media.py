@@ -13,6 +13,7 @@ FIGURES = {
     "Tela Menu: Home": "home",
     "Tela Menu: Filmes": "filmes",
     "Tela Menu: Clientes": "clientes",
+    "Cadastro de Categorias": "categorias",
 }
 
 
