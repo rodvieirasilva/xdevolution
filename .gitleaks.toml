@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Sanitized connection-string placeholders"
+regexes = ['''Password=CHANGE_ME''', '''User ID=CHANGE_ME''']

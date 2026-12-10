@@ -1,0 +1,10 @@
+[tools]
+gitleaks = "latest"
+
+[tasks.gitleaks]
+description = "Scan the repository for leaked secrets"
+run = "gitleaks detect --source . --no-banner"
+
+[tasks.verify]
+description = "Scan the full history for secrets"
+run = "gitleaks detect --source . --no-banner"
