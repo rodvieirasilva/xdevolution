@@ -13,6 +13,8 @@ RESX="$ROOT/XDEvolution/XDEvolution/Sistema/frmSplash.resx"
 OUT="$ROOT/media"
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
+# Optional desktop background for the splash GIF (e.g. a Windows 7 wallpaper).
+BACKGROUND_IMAGE=${BACKGROUND_IMAGE:-}
 
 for bin in soffice magick python3; do
   command -v "$bin" >/dev/null || { echo "missing $bin" >&2; exit 1; }
@@ -30,14 +32,28 @@ python3 "$ROOT/scripts/extract-media.py" "$WORK/figs/PRINCIPAL.html" "$RESX" "$O
 
 echo "== rendering the splash GIF"
 # frmSplash.cs slides the 380x266 window 12 px per timer tick until it leaves
-# the screen (screen width + 500). 101 frames at a 30 ms delay keep it legible.
+# the screen (screen width + 500). The GIF holds the first frame for ~0.6 s
+# before starting to move, and plays at a 30 ms delay to stay legible.
 rm -rf "$WORK/frames"
 mkdir -p "$WORK/frames"
+if [[ -n "$BACKGROUND_IMAGE" && -f "$BACKGROUND_IMAGE" ]]; then
+  echo "   desktop background: $BACKGROUND_IMAGE"
+  magick "$BACKGROUND_IMAGE" -resize '1024x768^' -gravity center -extent 1024x768 "$WORK/desktop.png"
+else
+  magick -size 1024x768 xc:'#2b2b33' "$WORK/desktop.png"
+fi
 i=0
+hold_frames=20
 for x in $(seq 322 12 1524); do
-  magick -size 1024x768 xc:'#2b2b33' "$OUT/splash-bg.png" -geometry "+${x}+246" -composite \
+  magick "$WORK/desktop.png" "$OUT/splash-bg.png" -geometry "+${x}+246" -composite \
     -resize 640x480 "$WORK/frames/frame_$(printf '%04d' "$i").png"
   i=$((i + 1))
+  if (( x == 322 )); then
+    for _ in $(seq 1 $((hold_frames - 1))); do
+      cp "$WORK/frames/frame_0000.png" "$WORK/frames/frame_$(printf '%04d' "$i").png"
+      i=$((i + 1))
+    done
+  fi
 done
 magick -delay 3 -loop 0 "$WORK"/frames/frame_*.png -layers Optimize "$OUT/splash.gif"
 
