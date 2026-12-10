@@ -9,7 +9,7 @@ set -euo pipefail
 
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 DOC="$ROOT/Documentação/PRINCIPAL.doc"
-RESX="$ROOT/XDEvolution/XDEvolution/Sistema/frmSplash.resx"
+
 OUT="$ROOT/media"
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
@@ -20,15 +20,15 @@ for bin in soffice magick python3; do
   command -v "$bin" >/dev/null || { echo "missing $bin" >&2; exit 1; }
 done
 [[ -f "$DOC" ]] || { echo "missing $DOC" >&2; exit 1; }
-[[ -f "$RESX" ]] || { echo "missing $RESX" >&2; exit 1; }
+
 
 mkdir -p "$OUT" "$WORK/figs"
 
 echo "== converting the TCC document to HTML"
 soffice --headless --convert-to html --outdir "$WORK/figs" "$DOC" >/dev/null
 
-echo "== extracting figures and the splash background"
-python3 "$ROOT/scripts/extract-media.py" "$WORK/figs/PRINCIPAL.html" "$RESX" "$OUT"
+echo "== extracting figures"
+python3 "$ROOT/scripts/extract-media.py" "$WORK/figs/PRINCIPAL.html" "$OUT"
 
 # The Windows taskbar (with the clock) from the bottom of the "Cadastro de Categorias" print.
 magick "$OUT/categorias.png" -gravity south -crop 1024x40+0+0 +repage "$OUT/taskbar.png"
@@ -52,7 +52,7 @@ for x in $(seq 322 12 1524); do
   # One process per frame: a white base saved to disk comes back Gray and
   # flattens the taskbar colors, so base + taskbar + splash are composed together.
   magick "${desktop[@]}" "$OUT/taskbar.png" -gravity south -composite \
-    -gravity northwest "$OUT/splash-bg.png" -geometry "+${x}+246" -composite \
+    -gravity northwest "$OUT/splash.png" -geometry "+${x}+246" -composite \
     -resize 640x480 "$WORK/frames/frame_$(printf '%04d' "$i").png"
   i=$((i + 1))
   if (( x == 322 )); then
@@ -64,5 +64,5 @@ for x in $(seq 322 12 1524); do
 done
 magick -delay 3 -loop 0 "$WORK"/frames/frame_*.png -layers Optimize "$OUT/splash.gif"
 
-rm -f "$OUT/splash-bg.png"
+
 echo "== done: media written to $OUT"

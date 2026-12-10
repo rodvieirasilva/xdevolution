@@ -1,9 +1,7 @@
-"""Extract screenshots from the TCC document and the splash background from the form resources."""
+"""Extract screenshots from the TCC document into the media folder."""
 
-import base64
 import shutil
 import sys
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 # Figure captions in the document -> output file name.
@@ -41,24 +39,12 @@ def extract_figures(html_path: Path, out_dir: Path) -> None:
         print(f"   {caption} -> {target.name}")
 
 
-def extract_splash_background(resx_path: Path, out_dir: Path) -> None:
-    tree = ET.parse(resx_path)
-    for data in tree.getroot().iter("data"):
-        value = data.find("value")
-        if data.get("name") == "$this.BackgroundImage" and value is not None and value.text:
-            (out_dir / "splash-bg.png").write_bytes(base64.b64decode(value.text))
-            print("   splash background -> splash-bg.png")
-            return
-    raise SystemExit("splash background not found in the form resources")
-
-
 def main() -> None:
-    if len(sys.argv) != 4:
-        raise SystemExit("usage: extract-media.py <PRINCIPAL.html> <frmSplash.resx> <output dir>")
-    html_path, resx_path, out_dir = (Path(arg) for arg in sys.argv[1:4])
+    if len(sys.argv) != 3:
+        raise SystemExit("usage: extract-media.py <PRINCIPAL.html> <output dir>")
+    html_path, out_dir = (Path(arg) for arg in sys.argv[1:3])
     out_dir.mkdir(parents=True, exist_ok=True)
     extract_figures(html_path, out_dir)
-    extract_splash_background(resx_path, out_dir)
 
 
 if __name__ == "__main__":
